@@ -2,6 +2,7 @@
 {
   "name": "Suthra Punjab Fazilpur Field Management",
   "short_name": "Fazilpur Field",
+  "id": "fazilpur-field-management",
   "description": "Suthra Punjab Fazilpur Field Management App for GPS attendance, QR scanning and cleanliness monitoring.",
   "lang": "ur",
   "dir": "rtl",
