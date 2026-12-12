@@ -12,6 +12,7 @@
   "orientation": "portrait",
   "background_color": "#f3f6f4",
   "theme_color": "#0b5d45",
+  "categories": ["business", "government", "productivity"],
   "icons": [
     {
       "src": "././icon-192.png",
