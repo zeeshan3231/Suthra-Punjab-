@@ -1,13 +1,11 @@
 [
   {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
+    "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.zeeshan3231.twa",
       "sha256_cert_fingerprints": [
-        "2C:5F:98:CA:E1:1E:78:28:DA:3E:09:B3:36:92:61:C9:82:94:CE:2E:03:3E:24:CE:54:46:C4:08:67:73:E2:BF"
+        "2c:5f:98:ca:e1:1e:78:28:da:3e:09:b3:36:92:61:c9:82:94:ce:2e:03:3e:24:ce:54:46:c4:08:67:73:e2:bf"
       ]
     }
   }
